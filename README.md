@@ -1,7 +1,7 @@
 # Hi there, I'm Vibitha! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=500&lines=Cloud+%26+DevOps;Software+Engineer;CS+Undergrad+%40+York+University;Azure+Administrator+Associate;Always+learning%2C+always+building!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=500&lines=Cloud+%26+DevOps;Software+Engineer;CS+Undergrad+%40+York+University;Azure+Administrator+Associate;Exploring+Networking+%26+Security;Always+learning%2C+always+building!" alt="Typing SVG" />
 </p>
 
 ## 🙋‍♀️ About Me
@@ -58,6 +58,7 @@
       <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white"/>
       <img src="https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white"/>
       <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white"/>
     </td>
   </tr>
 </table>
