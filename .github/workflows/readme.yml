@@ -14,8 +14,8 @@ jobs:
   readme:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: 24
       - run: npm install
@@ -24,73 +24,8 @@ jobs:
           WEATHER_API_KEY: ${{ secrets.WEATHER_API_KEY }}
         run: node build-svg.js
       - name: Commit changes
-        uses: EndBug/add-and-commit@v11
-        with:
-          author_name: github-actions[bot]
-          author_email: 41898282+github-actions[bot]@users.noreply.github.com
-          message: "Auto updating my readme"
-          add: "*.svg"nname: Update readme
-
-on:
-  schedule:
-    - cron: "0 4 * * *"
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: write
-
-jobs:
-  readme:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 24
-      - run: npm install
-      - name: Generate readme
-        env:
-          WEATHER_API_KEY: ${{ secrets.WEATHER_API_KEY }}
-        run: node build-svg.js
-      - name: Commit changes
-        uses: EndBug/add-and-commit@v11
-        with:
-          author_name: github-actions[bot]
-          author_email: 41898282+github-actions[bot]@users.noreply.github.com
-          message: "Auto updating my readme"
-          add: "*.svg"name: Update readme
-
-on:
-  schedule:
-    - cron:  "0 4 * * *"
-  push:
-    branches:
-      - main
-jobs:
-  readme:
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: actions/checkout@v2
-      - name: Use Node.js 14.x
-        uses: actions/setup-node@v2
-        with:
-          node-version: 14.x
-      - run: npm install
-
-      - name: Generate readme
-        env:
-          WEATHER_API_KEY: ${{ secrets.WEATHER_API_KEY }}
-        run: node build-svg.js
-
-      - name: Commit changes
-        uses: EndBug/add-and-commit@v4
-        with:
-          author_name: Emayan Vadivel
-          author_email: em241005@dal.ca
-          message: "Auto updating my readme"
-          add: "*.svg"
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add *.svg
+          git diff --cached --quiet || (git commit -m "Auto updating my readme" && git push)
